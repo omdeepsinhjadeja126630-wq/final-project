@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Blog — MyPortfolio</title>
+  <style>
+    body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#f9fafc;}
+    header{background:#111;color:#fff;padding:14px 0;}
+    nav{display:flex;justify-content:space-between;align-items:center;width:90%;margin:auto;}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;}
+    nav a{color:#fff;text-decoration:none;font-weight:600;}
+    nav a:hover{text-decoration:underline;}
+    section{padding:40px;width:90%;margin:auto;}
+    h1{text-align:center;margin-bottom:30px;}
+    .posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+    .post{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);overflow:hidden;transition:transform .2s;}
+    .post:hover{transform:translateY(-5px);}
+    .post img{width:100%;height:180px;object-fit:cover;}
+    .content{padding:15px;}
+    .content h3{margin:0 0 8px 0;}
+    .content p{font-size:0.9rem;color:#555;}
+    footer{background:#111;color:#fff;text-align:center;padding:14px 0;margin-top:30px;}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h2>MyPortfolio</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section>
+    <h1>Latest Blog Posts</h1>
+    <div class="posts">
+      <div class="post">
+        <img src="picture/blog1.png" alt="Blog 1">
+        <div class="content">
+          <h3>Design Trends 2025</h3>
+          <p>Explore the latest UI/UX trends shaping the web design world this year.</p>
+        </div>
+      </div>
+      <div class="post">
+        <img src="picture/blog2.png" alt="Blog 2">
+        <div class="content">
+          <h3>Building Responsive Layouts</h3>
+          <p>Learn how to create adaptive layouts using CSS Grid and Flexbox easily.</p>
+        </div>
+      </div>
+      <div class="post">
+        <img src="picture/blog3.png" alt="Blog 3">
+        <div class="content">
+          <h3>Improving Page Performance</h3>
+          <p>Quick tips for optimizing load times and user experience on your website.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2025 MyPortfolio. All Rights Reserved.</footer>
+</body>
+</html>
